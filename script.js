@@ -7,11 +7,11 @@ const verifyBtn = document.getElementById("verify");
 
 // 1. Array of 5 unique image URLs
 const imageSources = [
-   "https://picsum.photos/id/237/200/300",
-   "https://picsum.photos/seed/picsum/200/300",
-    "https://picsum.photos/200/300?grayscale",
-    "https://picsum.photos/200/300/",
-    "https://picsum.photos/200/300.jpg"
+    "https://picsum.photos/id/237/200",
+    "https://picsum.photos/id/238/200",
+    "https://picsum.photos/id/239/200",
+    "https://picsum.photos/id/240/200",
+    "https://picsum.photos/id/241/200"
 ];
 
 // This will store the two clicked images
